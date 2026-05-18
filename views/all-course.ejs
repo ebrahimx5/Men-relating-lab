@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>All Courses</h1>
+    <% allCourses.forEach((one) => { %>
+        
+        <h3>Course title: <%= one.title %></h3>
+        <a href="/courses/<%= one._id %>">see details</a>
+
+    <% }) %>
+</body>
+</html>

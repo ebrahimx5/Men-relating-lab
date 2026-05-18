@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Course details</h1>
+
+    <p>Course title: <%= foundCourse.title %></p>
+    <p>Course price: <%= foundCourse.price %></p>
+    <p>Course description: <%= foundCourse.description %></p>
+    <p>Course instructor: <%= foundCourse.instructor.name %></p>
+    <form action="/courses/delete/<%= foundCourse._id %>" method="post">
+        <button >Delete Course</button>
+    </form>
+    <p>Course reviews:</p>
+    <% foundCourse.reviews.forEach((review) => { %>
+        
+        <p>Student name: <%= review.studentName %></p>
+        <p>rating: <%= review.rating %></p>
+        <p>comment: <%= review.comment %></p> 
+   <% }) %>
+</body>
+</html>
